@@ -1,0 +1,35 @@
+# Python 3.11 - Зависимости для Token Analytics Server
+# Установка: pip install -r requirements.txt
+
+# Веб-фреймворк
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+
+# Blockchain и Web3 (совместимая с Python 3.11)
+web3==6.15.1
+websockets==12.0
+
+# HTTP клиент
+requests==2.31.0
+
+# Работа с данными
+pydantic==2.5.0
+
+# Переменные окружения
+python-dotenv==1.0.0
+
+# Логирование (улучшенное)
+colorlog==6.8.0
+
+# Математика и время
+python-dateutil==2.8.2
+
+# Мониторинг (опционально)
+psutil==5.9.6
+
+# Базовые утилиты
+typing-extensions==4.8.0
+
+# Тестирование (опционально)
+pytest==7.4.3
+pytest-asyncio==0.21.1

@@ -1,0 +1,43 @@
+# Secrets
+.env
+*.key
+*.pem
+*.rar
+*.zip
+blockchain_full_token_server.rar
+nul
+
+# IDEs
+.idea/
+.vs/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+dist/
+build/
+*.egg-info/
+
+# Logs and data
+logs/
+*.log
+data/
+excel_exports/
+temp/
+1.txt
+readme
+"9.22_new_export_DB_to_EXELL сырые данные .py"
+"api_server_рабочий допиливаю время поменяю на гес.py"
+"collector пол рабочий  без бд токенов.py"
+"collector раб но с ошибка доступа к бд.py"
+"token_FULL_server рабочий код с записью в ексель.py"
+"token_FULL_server2 _ без записи в ексель и ебашит кучу запросов.py"
+"token_FULL_server_ГПТ переработал для экономии.py"
+"ТЕСТ ДБ.py"
+"джей"
+"диагностика.py"
