@@ -1,6 +1,9 @@
 """
 High Speed Token Data Collector - ИНТЕГРИРОВАННАЯ ВЕРСИЯ
 Использует предзагруженную базу токенов для мгновенного получения данных
+
+📢 Telegram: @alligatorCCCP
+☕ Donation (TON): UQA7lZoftylpJmdMt_FQp9g6Go-DV1Fsn64nyxy8yojHLMDn
 """
 
 import asyncio
@@ -245,7 +248,15 @@ def setup_logging() -> logging.Logger:
     return logging.getLogger(__name__)
 
 
+# =====================================================
+# КОНТАКТЫ И ПОДДЕРЖКА
+# =====================================================
+TELEGRAM_CHANNEL = "@alligatorCCCP"
+DONATION_WALLET = "UQA7lZoftylpJmdMt_FQp9g6Go-DV1Fsn64nyxy8yojHLMDn"
+
 logger = setup_logging()
+logger.info(f"🚀 Проект от {TELEGRAM_CHANNEL}")
+logger.info(f"☕ Поддержать автора (TON): {DONATION_WALLET}")
 
 
 # =====================================================

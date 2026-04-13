@@ -3,10 +3,26 @@
 ![Blockchain](https://img.shields.io/badge/Blockchain-Ethereum-blueviolet?style=for-the-badge&logo=ethereum)
 ![Python](https://img.shields.io/badge/Python-3.11+-blue?style=for-the-badge&logo=python)
 ![Real-Time](https://img.shields.io/badge/Performance-High%20Speed-red?style=for-the-badge)
-![DeFi](https://img.shields.io/badge/DeFi-Intelligence-gold?style=for-the-badge)
+![Telegram](https://img.shields.io/badge/Join-Telegram-blue?style=for-the-badge&logo=telegram)
 
 > **👑 Элитное инженерное решение для мониторинга Ethereum в реальном времени.**  
 > Создано для тех, кому нужны данные со скоростью блокчейна.
+
+---
+
+## 📢 Наш канал в Telegram
+Следите за обновлениями и новыми версиями здесь:  
+👉 **[@alligatorCCCP](https://t.me/alligatorCCCP)**
+
+---
+
+## ☕ Поддержать проект
+Если этот софт сэкономил ваше время или заработал вам денег, буду благодарен за "чашечку кофе":  
+
+**TON Wallet:**  
+`UQA7lZoftylpJmdMt_FQp9g6Go-DV1Fsn64nyxy8yojHLMDn`  
+
+<img src="qr_code.png" width="200" alt="TON Wallet QR Code">
 
 ---
 
@@ -74,7 +90,9 @@ python api_server.py
 ---
 
 ## 👨‍💻 Разработчик
-**🔥 Blockchain Architect & Performance Wizard 🔥**
+**🔥 Blockchain Architect & Performance Wizard 🔥**  
+Канал: [@alligatorCCCP](https://t.me/alligatorCCCP)  
+
 > *"Каждая миллисекунда важна. Каждый байт памяти на счету. Код должен работать как швейцарские часы."*
 
 ---
@@ -83,6 +101,7 @@ python api_server.py
 1. Проверьте валидность `INFURA_API_KEY`.
 2. Убедитесь, что порт `8000` (или ваш кастомный) свободен.
 3. Загляните в `logs/collector.log` — там все ответы.
+4. Пишите в канал: [@alligatorCCCP](https://t.me/alligatorCCCP)
 
 ---
 *Сделано с ❤️ для блокчейн-комьюнити.*

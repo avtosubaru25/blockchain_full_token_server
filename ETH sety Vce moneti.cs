@@ -1,3 +1,5 @@
+// 📢 Telegram: @alligatorCCCP
+// ☕ Donation (TON): UQA7lZoftylpJmdMt_FQp9g6Go-DV1Fsn64nyxy8yojHLMDn
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
