@@ -39,13 +39,24 @@
 ---
 
 ## 🛠 Технологический стек (The Engine)
-| Компонент | Технология | Предназначение |
+| Компонент | Технология | Пакет |
 | :--- | :--- | :--- |
-| **Core** | `Python 3.11+` | Основная логика и асинхронность |
-| **Network** | `Web3.py`, `Websockets` | Интеграция с блокчейном |
-| **Storage** | `SQLite3` | Локальное хранилище данных |
-| **API** | `FastAPI`, `Uvicorn` | Веб-интерфейс доступа к данным |
-| **Data** | `Pydantic`, `Requests` | Валидация и внешние источники |
+| **Core** | `Python 3.11+` | `asyncio` |
+| **Network** | `Web3.py` | `websockets` |
+| **Storage** | `SQLite3` | `sqlite3` |
+| **API** | `FastAPI` | `uvicorn` |
+| **Data** | `Pydantic` | `requests` |
+
+---
+
+## 🔥 Другие проекты экосистемы
+| Проект | Описание | Ссылка |
+| :--- | :--- | :--- |
+| **🐝 VidBee** | Платформа для работы с видео | [View](https://github.com/avtosubaru25/VidBee) |
+| **📈 Binance_korrel** | Анализ корреляций на Binance | [View](https://github.com/avtosubaru25/Binance_korrel) |
+| **💼 hh-tool** | Автоматизация откликов на HeadHunter | [View](https://github.com/avtosubaru25/hh-applicant-tool) |
+| **🧩 captcha-yolo** | Взлом капчи через Deep Learning | [View](https://github.com/avtosubaru25/captcha-yolo) |
+| **🤖 TBA** | Trade Bot Arbitrage (Арбитражный бот) | [View](https://github.com/avtosubaru25/TBA) |
 
 ---
 
@@ -72,12 +83,6 @@ python api_server.py
 
 ---
 
-## 🎯 Режимы работы
-- **`TOKENS_ONLY`**: Сбор только ERC-20 переводов. Минимальная нагрузка, максимум смысла.
-- **`ALL_EVENTS`**: Полный дамп всех событий блока. Требует SSD и железные нервы.
-
----
-
 ## 📂 Архитектура проекта
 ```bash
 ├── 📡 api_server.py        # Входная точка и API
@@ -90,18 +95,13 @@ python api_server.py
 ---
 
 ## 👨‍💻 Разработчик
-**🔥 Blockchain Architect & Performance Wizard 🔥**  
-Канал: [@alligatorCCCP](https://t.me/alligatorCCCP)  
-
-> *"Каждая миллисекунда важна. Каждый байт памяти на счету. Код должен работать как швейцарские часы."*
+**🔥 AI AGENT & Blockchain Architect 🔥**  
+GitHub: [avtosubaru25](https://github.com/avtosubaru25)  
+Telegram: [@alligatorCCCP](https://t.me/alligatorCCCP)  
 
 ---
 ## 🆘 Troubleshooting & Support
-Если система не заводится:
-1. Проверьте валидность `INFURA_API_KEY`.
-2. Убедитесь, что порт `8000` (или ваш кастомный) свободен.
-3. Загляните в `logs/collector.log` — там все ответы.
-4. Пишите в канал: [@alligatorCCCP](https://t.me/alligatorCCCP)
+Пишите в канал: [@alligatorCCCP](https://t.me/alligatorCCCP)
 
 ---
 *Сделано с ❤️ для блокчейн-комьюнити.*
